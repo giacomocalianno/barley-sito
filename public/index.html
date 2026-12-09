@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Barley Pub – Martina Franca | Menu, asporto e consegna</title>
+    <meta name="description" content="Barley Pub a Martina Franca: hamburger artigianali, panini, piadine e secondi. Ordina su WhatsApp con asporto o consegna a domicilio.">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/favicon-192.png">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&family=Cinzel:wght@800;900&family=Reenie+Beanie&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="hero" id="inizio">
+    <img class="hero-photo" src="assets/images/birra.jpg" alt="Birra spillata alla spina" width="1600" height="1067" fetchpriority="high">
+
+    <nav class="nav" aria-label="Sezioni">
+        <a class="brand" href="#inizio">BARLEY</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Apri il menu di navigazione"><span></span></button>
+        <div class="nav-links" id="navLinks">
+            <a href="#menu">Menu</a>
+            <a href="#chi-siamo">Su di noi</a>
+            <a href="#galleria">Galleria</a>
+            <a href="#contatti">Orari</a>
+        </div>
+    </nav>
+
+    <div class="hero-text">
+        <p class="kicker">Pub · Martina Franca</p>
+        <h1>Birra vera,<br><span>cucina vera.</span></h1>
+        <p class="hero-sub">Hamburger artigianali, piadine e secondi alla griglia. Al tavolo, da asporto o a casa tua.</p>
+        <div class="hero-buttons">
+            <button type="button" class="hero-btn solid" id="heroOrder">Ordina ora</button>
+            <a class="hero-btn ghost" id="heroMenu" href="#menu" hidden>Guarda il menu</a>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <section class="split" id="chi-siamo">
+        <div>
+            <h2>Birre</h2>
+            <p>Scopri la nostra selezione di birre artigianali, spillate con cura e passione. Dalle IPA luppolate alle stout intense e avvolgenti, ogni bicchiere racconta una storia di tradizione e innovazione. Perfette per accompagnare la tua serata o per un momento di puro relax.</p>
+        </div>
+        <div class="split-right">
+            <h2>Cibo</h2>
+            <p>Ingredienti locali, ricette genuine e un tocco di creatività. Il nostro menù è pensato per esaltare i sapori della terra e abbinarsi perfettamente alle nostre bevande. Dai burger artigianali ai piatti da condividere, il comfort food incontra l'eccellenza.</p>
+        </div>
+    </section>
+
+    <div class="photo-row">
+        <div class="photo"><img src="assets/images/spine.jpg" alt="Spine al bancone" loading="lazy"></div>
+        <div class="photo"><img src="https://images.unsplash.com/photo-1594035900144-17151c9910af?q=80&w=500&auto=format&fit=crop" alt="Birra al bancone" loading="lazy"></div>
+        <div class="photo"><img src="https://images.unsplash.com/photo-1619250946878-4965964efe54?q=80&w=500&auto=format&fit=crop" alt="Hamburger" loading="lazy"></div>
+        <div class="photo"><img src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?q=80&w=500&auto=format&fit=crop" alt="Panino servito in carta" loading="lazy"></div>
+    </div>
+
+    <section class="menu" id="menu">
+        <h2 class="massive massive-menu">IL MENU</h2>
+
+        <div class="tabs" role="tablist">
+            <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="food">FOOD</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-tab="drink">DRINK</button>
+        </div>
+
+        <div class="panel active" data-panel="food"></div>
+        <div class="panel" data-panel="drink"></div>
+
+        <p class="menu-intro">Apri una categoria, aggiungi i piatti e invia l'ordine su WhatsApp. Si paga al ritiro o alla consegna.</p>
+        <p class="menu-notes" id="menuNotes"></p>
+    </section>
+
+    <section class="tacos">
+        <h2 class="script-title">Tacos</h2>
+        <div class="tacos-grid">
+            <article class="taco">
+                <h3>Pollo</h3>
+                <p>Tacos di mais con pollo, lattuga, pico de gallo, salsa ranch</p>
+                <img class="taco-pollo" src="assets/images/taco-pollo.png" alt="Taco di pollo" loading="lazy">
+            </article>
+            <article class="taco">
+                <h3>Veg</h3>
+                <p>Tacos di mais con verdure miste, pico de gallo, guacamole</p>
+                <img class="taco-veg" src="assets/images/taco-veg.png" alt="Taco vegetariano" loading="lazy">
+            </article>
+            <article class="taco">
+                <h3>Carne</h3>
+                <p>Tacos di mais con chili di carne, lattuga, pico de gallo, salsa yogurt</p>
+                <img class="taco-carne" src="assets/images/taco-carne.png" alt="Taco di carne" loading="lazy">
+            </article>
+        </div>
+    </section>
+
+    <section class="gallery" id="galleria" aria-label="Galleria">
+        <figure class="g1"><img src="assets/images/spine.jpg" alt="Spine al bancone" loading="lazy"></figure>
+        <figure class="g2"><img src="https://images.unsplash.com/photo-1565539383096-875303015bd2?q=80&w=1200&auto=format&fit=crop" alt="Atmosfera del pub" loading="lazy"></figure>
+        <figure class="g3"><img src="assets/images/birra.jpg" alt="Birra appena spillata" loading="lazy"></figure>
+        <figure class="g4"><img src="https://images.unsplash.com/photo-1687881063470-a78e6ea2590e?q=80&w=1200&auto=format&fit=crop" alt="Serata al pub" loading="lazy"></figure>
+        <figure class="g5"><img src="https://images.unsplash.com/photo-1558030137-a56c1b004fa3?q=80&w=1200&auto=format&fit=crop" alt="Piatto di carne" loading="lazy"></figure>
+    </section>
+</main>
+
+<footer class="footer" id="contatti">
+    <div class="footer-grid">
+        <iframe title="Mappa del Barley Pub" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.8795409418403!2d17.335891674512506!3d40.69865053843516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x134653a068f3cf91%3A0xface4dd5e716db0a!2sBarley%20Pub!5e0!3m2!1sit!2sit" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <div class="footer-content">
+            <div class="info">
+                <div>
+                    <h3>Orari</h3>
+                    <p id="infoOrari"></p>
+                </div>
+                <div>
+                    <h3>Dove siamo</h3>
+                    <p id="infoIndirizzo"></p>
+                </div>
+            </div>
+
+            <div class="socials">
+                <a href="https://wa.me/393314537273" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                <a href="https://www.instagram.com/barleypub_martina" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                <a href="https://www.facebook.com/share/1DZk9jJN7M/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg></a>
+            </div>
+
+            <p class="footer-text">Il concetto di Barley è offrire cibo e birra di altissima qualità in un ambiente autentico. Dalla nostra fondazione, Barley è cresciuto diventando un punto di riferimento per gli amanti della birra artigianale. Il contenuto di questo sito è protetto da copyright ed è di proprietà di Barley Pub S.r.l.</p>
+
+            <p class="footer-logo">BARLEY</p>
+        </div>
+    </div>
+</footer>
+
+<button type="button" class="cart-button" id="cartButton">
+    <span id="cartLabel">Ordina ora</span>
+    <span class="cart-count" id="cartCount" hidden>0</span>
+</button>
+
+<!-- Scelta di varianti e aggiunte -->
+<dialog class="sheet" id="itemDialog" aria-labelledby="itemTitle">
+    <form id="itemForm">
+        <div class="sheet-head">
+            <h2 id="itemTitle"></h2>
+            <button type="button" class="close" data-close aria-label="Chiudi">×</button>
+        </div>
+        <div id="itemOptions"></div>
+        <label class="field">Note (facoltative)
+            <input type="text" name="nota" maxlength="120" placeholder="Es. senza cipolla">
+        </label>
+        <button type="submit" class="primary" id="itemSubmit"></button>
+    </form>
+</dialog>
+
+<!-- Carrello e invio ordine -->
+<dialog class="sheet" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="sheet-head">
+        <h2 id="cartTitle">Il tuo ordine</h2>
+        <button type="button" class="close" data-close aria-label="Chiudi">×</button>
+    </div>
+
+    <p class="cart-empty" id="cartEmpty">Il carrello è vuoto. Apri una categoria del menu e tocca “+”.</p>
+
+    <form id="orderForm" novalidate>
+        <ul class="cart-lines" id="cartLines"></ul>
+
+        <div class="order-fields">
+            <fieldset class="choice">
+                <legend>Come lo vuoi?</legend>
+                <label><input type="radio" name="tipo" value="consegna" checked> Consegna</label>
+                <label><input type="radio" name="tipo" value="asporto"> Asporto</label>
+            </fieldset>
+
+            <label class="field half">Nome
+                <input type="text" name="nome" autocomplete="name" maxlength="60">
+            </label>
+            <label class="field half">Telefono
+                <input type="tel" name="telefono" autocomplete="tel" maxlength="20">
+            </label>
+            <label class="field" id="addressField">Indirizzo di consegna (via, civico, citofono)
+                <input type="text" name="indirizzo" autocomplete="street-address" maxlength="120">
+            </label>
+            <label class="field">Orario desiderato (vuoto = il prima possibile)
+                <input type="time" name="orario">
+            </label>
+            <label class="field">Allergie, intolleranze o altre richieste
+                <textarea name="note" rows="2" maxlength="300"></textarea>
+            </label>
+        </div>
+
+        <div class="order-summary">
+            <dl class="totals">
+                <div><dt>Piatti</dt><dd id="subtotal"></dd></div>
+                <div id="deliveryRow"><dt>Consegna</dt><dd id="delivery"></dd></div>
+                <div class="total"><dt>Totale</dt><dd id="total"></dd></div>
+            </dl>
+
+            <p class="alert" id="orderAlert" role="alert"></p>
+
+            <button type="submit" class="primary" id="orderSubmit">Invia su WhatsApp</button>
+            <p class="hint">Si apre WhatsApp con il messaggio già scritto: premi <strong>Invia</strong> e attendi la nostra conferma. L'ordine è valido solo dopo la conferma. Il sito non salva i tuoi dati su alcun server: vengono inviati al pub con il messaggio.</p>
+            <p class="hint" id="waFallback" hidden>WhatsApp non si è aperto? <a id="waLink" target="_blank" rel="noopener">Tocca qui</a>.</p>
+            <button type="button" class="link" id="clearCart">Svuota carrello</button>
+        </div>
+    </form>
+</dialog>
+
+<p class="toast" id="toast" role="status"></p>
+
+<script src="js/config.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/menu-view.js"></script>
+<script src="js/order.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/hero.js"></script>
+</body>
+</html>

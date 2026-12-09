@@ -1,0 +1,14 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and tools
+.vscode/
+.idea/
+.claude/
+
+# Local scratch files
+*.log
+*.tmp
+_mock*.html
